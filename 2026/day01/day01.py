@@ -20,7 +20,7 @@ def run_part_one(mode, expected = None):
     multiplied_ids = container_array[0][0] * container_array[1][0] * container_array[2][0]
     print_and_verify_answer(mode, "one", multiplied_ids, expected)
 
-# Multiply the counts of the three LEAST popular items
+# Multiply the IDs of the three LEAST popular items
 def run_part_two(mode, expected = None):
     containers = open_file( mode + ".txt")
     container_array = build_inventory(containers)
