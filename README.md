@@ -15,7 +15,7 @@ Started in 2022, but I'll backfill previous years when I need a festive boost.
 ⬜ = incomplete or not attempted  
 
 ### Stats
-**2026:**  🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ _(2)_  
+**2026:**  🟨🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ _(4)_  
 **2025:**  🟨🟧🟧🟨🟧🟧🟨🟧⬛⬛⬛⬜ _(19)_  
 **2024:**  🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧⬛⬛🟧🟧⬛⬛ _(46)_  
 **2023:**  🟨🟨🟨🟨🟧🟨🟨🟧⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ _(16)_  
