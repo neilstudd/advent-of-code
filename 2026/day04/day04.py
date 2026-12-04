@@ -3,7 +3,6 @@ sys.path.append(os.path.join(os.path.dirname(__file__), '..', 'common'))
 from common import open_file, print_and_verify_answer
 
 def find_smallest_loop(barcode):
-    best_loop_size = len(barcode)
     for loop_size in range(1, len(barcode) + 1):
         valid_wrap = True
         for offset in range(loop_size):
@@ -20,7 +19,7 @@ def find_smallest_loop(barcode):
                 break
         if valid_wrap:
             return loop_size
-    return best_loop_size
+    return len(barcode)
 
 def run_part_one(mode, expected = None):
     barcodes = open_file( mode + ".txt")
@@ -37,7 +36,7 @@ def run_part_two(mode, expected = None):
 
 # ADD EXPECTED OUTPUTS TO TESTS HERE 👇
 run_part_one("test", 16)
-run_part_one("prod", 0)
+run_part_one("prod", 8064)
 run_part_two("test2", 16)
 run_part_two("prod", 1640)
 # Now run it and watch the magic happen 🪄
